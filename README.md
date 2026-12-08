@@ -18,7 +18,7 @@
 
 | Project                                          | Focus                                                        |
 | :----------------------------------------------- | :----------------------------------------------------------- |
-| [ChoreoMol](https://pypi.org/project/choreomol/) | Molecular conformer generation using ensemble priors and torsional refinement. Formerly known as MANIMOL. |
+| [ChoreoMol](https://pypi.org/project/choreomol/) | Molecular conformer generation using ensemble priors and torsional refinement. |
 | [DR-CLIP](https://github.com/NieJingZhe/DR-CLIP) | A vision–language approach to object counting in remote sensing imagery. |
 
 ### GitHub Activity
