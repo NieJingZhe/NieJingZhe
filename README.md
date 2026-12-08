@@ -8,11 +8,11 @@
 
 ### Research Interests
 
+- **AI algorithms:** machine learning and deep learning for biomedical engineering
 - **AI for Science (AI4S):** AI methods for scientific discovery
 - **Brain–computer interfaces:** algorithms for neural signal analysis and decoding
 - **AI-driven drug discovery (AIDD):** molecular modeling and conformer generation
 - **Multimodal AI:** cross-modal representation learning and vision–language models
-- **AI algorithms:** machine learning and deep learning for biomedical engineering
 
 ### Selected Work
 
